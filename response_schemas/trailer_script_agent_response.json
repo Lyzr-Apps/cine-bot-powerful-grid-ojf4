@@ -1,0 +1,40 @@
+{
+  "agent_name": "Trailer Script Agent",
+  "agent_id": "699a54f9bade9b14a87bd644",
+  "description": "Creates trailer scripts, scene-by-scene breakdowns, shot descriptions, pacing notes, and storyboard text narratives from film concept descriptions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "concept_summary": "string",
+    "scenes": [
+      {
+        "scene_number": "number",
+        "title": "string",
+        "visual_description": "string",
+        "dialogue_or_voiceover": "string",
+        "duration_seconds": "number"
+      }
+    ],
+    "pacing_notes": "string",
+    "music_cues": "string",
+    "storyboard_narrative": "string",
+    "target_audience_fit": "string"
+  },
+  "example_response": {
+    "concept_summary": "High-level trailer concept summary",
+    "scenes": [
+      {
+        "scene_number": 0,
+        "title": "Scene title",
+        "visual_description": "Detailed visual description of the scene",
+        "dialogue_or_voiceover": "Dialogue or voiceover text for the scene",
+        "duration_seconds": 0
+      }
+    ],
+    "pacing_notes": "Pacing and tempo details",
+    "music_cues": "Music cue descriptions",
+    "storyboard_narrative": "Full storyboard narrative text",
+    "target_audience_fit": "How the trailer fits the target audience"
+  }
+}

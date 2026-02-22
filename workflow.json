@@ -1,0 +1,55 @@
+{
+  "name": "CineForge AI - Production Command Center",
+  "description": "A multi-agent production command center for a solo film production founder, featuring visual content generation, trailer scripting, meeting coordination, and email dispatch capabilities.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Founder Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "visual_agent",
+      "type": "Agent",
+      "label": "Visual Content Generator",
+      "nodeCategory": "agent",
+      "agent_id": "699a54f877fba476f42da07b"
+    },
+    {
+      "id": "trailer_agent",
+      "type": "Agent",
+      "label": "Trailer Script Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a54f9bade9b14a87bd644"
+    },
+    {
+      "id": "coordinator_agent",
+      "type": "Agent",
+      "label": "Meeting Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699a54f9c071730635042402"
+    },
+    {
+      "id": "email_agent",
+      "type": "Agent",
+      "label": "Email Dispatch Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699a5509f9f218c9deafb85f"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Production Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "visual_agent" },
+    { "source": "input_node", "target": "trailer_agent" },
+    { "source": "input_node", "target": "coordinator_agent" },
+    { "source": "coordinator_agent", "target": "email_agent" },
+    { "source": "visual_agent", "target": "output_node" },
+    { "source": "trailer_agent", "target": "output_node" },
+    { "source": "email_agent", "target": "output_node" }
+  ]
+}

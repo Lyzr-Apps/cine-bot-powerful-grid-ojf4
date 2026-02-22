@@ -1,0 +1,53 @@
+{
+  "project": "CineForge AI - Production Command Center",
+  "created_at": "2026-02-22",
+  "agents": {
+    "visual_content_generator_agent": {
+      "agent_id": "699a54f877fba476f42da07b",
+      "name": "Visual Content Generator Agent",
+      "node_id": "visual_agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "capabilities": ["image_output"],
+      "image_output_config": {
+        "model": "dall-e-3",
+        "credential_id": "lyzr_openai"
+      },
+      "response_schema": "response_schemas/visual_content_generator_agent_response.json"
+    },
+    "trailer_script_agent": {
+      "agent_id": "699a54f9bade9b14a87bd644",
+      "name": "Trailer Script Agent",
+      "node_id": "trailer_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "capabilities": ["text"],
+      "response_schema": "response_schemas/trailer_script_agent_response.json"
+    },
+    "meeting_coordinator_agent": {
+      "agent_id": "699a54f9c071730635042402",
+      "name": "Meeting Coordinator Agent",
+      "node_id": "coordinator_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "capabilities": ["text"],
+      "response_schema": "response_schemas/meeting_coordinator_agent_response.json"
+    },
+    "email_dispatch_agent": {
+      "agent_id": "699a5509f9f218c9deafb85f",
+      "name": "Email Dispatch Agent",
+      "node_id": "email_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "capabilities": ["text", "gmail_tools"],
+      "tool_configs": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "actions": ["GMAIL_SEND_EMAIL", "GMAIL_FETCH_EMAILS", "GMAIL_REPLY_TO_THREAD"]
+        }
+      ],
+      "response_schema": "response_schemas/email_dispatch_agent_response.json"
+    }
+  }
+}

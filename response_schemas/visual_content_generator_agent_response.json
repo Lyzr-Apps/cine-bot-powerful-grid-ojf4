@@ -1,0 +1,28 @@
+{
+  "agent_name": "Visual Content Generator Agent",
+  "agent_id": "699a54f877fba476f42da07b",
+  "description": "Generates production visuals including movie posters, set design concepts, merchandise artwork, and social media graphics based on the founder's creative briefs",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "creative_summary": "string",
+    "style_notes": "string",
+    "usage_suggestions": "string",
+    "revision_tips": "string"
+  },
+  "example_response": {
+    "creative_summary": "Description of creative choices made for the visual",
+    "style_notes": "Style and mood details of the generated visual",
+    "usage_suggestions": "Where and how to use the visual",
+    "revision_tips": "Suggestions for refinement"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

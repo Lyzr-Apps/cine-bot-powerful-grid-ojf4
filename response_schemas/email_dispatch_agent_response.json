@@ -1,0 +1,20 @@
+{
+  "agent_name": "Email Dispatch Agent",
+  "agent_id": "699a5509f9f218c9deafb85f",
+  "description": "Sends founder-approved emails to stakeholders via Gmail for meeting coordination and production communications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "confirmation_message": "string",
+    "email_details": "string",
+    "error_info": "string"
+  },
+  "example_response": {
+    "status": "Status of the email operation: sent, failed, or fetched",
+    "confirmation_message": "Confirmation of the action taken",
+    "email_details": "Summary of what was sent or fetched",
+    "error_info": "Empty string if no error, otherwise error details"
+  }
+}

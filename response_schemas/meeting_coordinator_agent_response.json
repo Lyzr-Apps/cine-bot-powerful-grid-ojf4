@@ -1,0 +1,22 @@
+{
+  "agent_name": "Meeting Coordinator Agent",
+  "agent_id": "699a54f9c071730635042402",
+  "description": "Drafts scheduling emails, proposes meeting times, and generates follow-up messages for production stakeholders based on founder's instructions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_subject": "string",
+    "email_body": "string",
+    "recipient_suggestion": "string",
+    "meeting_summary": "string",
+    "follow_up_notes": "string"
+  },
+  "example_response": {
+    "email_subject": "Subject line for the email",
+    "email_body": "Full email body text",
+    "recipient_suggestion": "Suggested recipient details",
+    "meeting_summary": "Brief summary for the founder",
+    "follow_up_notes": "Notes on follow-up actions"
+  }
+}
